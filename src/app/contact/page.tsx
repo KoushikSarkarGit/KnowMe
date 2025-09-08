@@ -1,32 +1,32 @@
 import { AnimatedPinCard } from "@/components/AnimatedPinCard";
 
 export default function ContactMe() {
-  interface contactdatatype {
-    id: number;
-    platform: string;
-    contact: string;
-    platformImage: string;
-  }
-  const contactdata: contactdatatype[] = [
-    {
-      id: 1,
-      platform: "Email",
-      contact: "sarkarkoushik557@gmail.com",
-      platformImage: "/email_logo.png",
-    },
-    {
-      id: 2,
-      platform: "Mobile",
-      contact: "9051276204",
-      platformImage: "/email_logo.png",
-    },
-    {
-      id: 3,
-      platform: "WhatsApp",
-      contact: "9051276204",
-      platformImage: "/email_logo.png",
-    },
-  ];
+  // interface contactdatatype {
+  //   id: number;
+  //   platform: string;
+  //   contact: string;
+  //   platformImage: string;
+  // }
+  // const contactdata: contactdatatype[] = [
+  //   {
+  //     id: 1,
+  //     platform: "Email",
+  //     contact: "sarkarkoushik557@gmail.com",
+  //     platformImage: "/email_logo.png",
+  //   },
+  //   {
+  //     id: 2,
+  //     platform: "Mobile",
+  //     contact: "9051276204",
+  //     platformImage: "/email_logo.png",
+  //   },
+  //   {
+  //     id: 3,
+  //     platform: "WhatsApp",
+  //     contact: "9051276204",
+  //     platformImage: "/email_logo.png",
+  //   },
+  // ];
   return (
     <>
       <main className=" bg-black/[0.96] antialiased bg-grid-white/[0.02]">

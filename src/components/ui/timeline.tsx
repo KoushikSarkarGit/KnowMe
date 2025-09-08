@@ -55,12 +55,12 @@ export const Timeline = ({ data }: { data: TimelineEntry[] }) => {
         </p>
       </div>
 
-      <div ref={ref} className="relative max-w-5xl mx-auto pb-20">
+      <div ref={ref} className="relative max-w-6xl mx-auto pb-20">
         {data.map((item, index) => (
           <div
             key={index}
             className={`flex justify-start  pt-10 ${
-              item.subPoint ? "md:pt-20" : "md:pt-35"
+              item.subPoint ? "md:pt-15" : "md:pt-30"
             } md:gap-10`}
           >
             <div className="sticky flex flex-col md:flex-row z-40 items-center top-40 self-start max-w-xs lg:max-w-sm md:w-1/2">

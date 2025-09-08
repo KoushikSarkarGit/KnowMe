@@ -101,6 +101,19 @@ export function TimelineComponent() {
       ),
     },
     {
+      title: "",
+      subPoint: true,
+      content: (
+        <div>
+          Developed backend APIs using Node.js and MongoDB, supporting multiple
+          front-end applications, collaborated with DevOps and cross-functional
+          teams to containerize applications (Docker) and deploy services on AWS
+          (EC2, S3) via CI/CD pipelines (GitHub Actions), ensuring scalable and
+          reliable releases.
+        </div>
+      ),
+    },
+    {
       title: "2025",
       subPoint: false,
       company: "PWC India",

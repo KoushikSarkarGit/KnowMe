@@ -10,10 +10,8 @@ function Footer() {
           <h2 className="text-white text-lg font-semibold mb-4">About Us</h2>
           <p className="mb-4 text-sm">
             Thank you for visiting!
-            <p className="mb-4 text-sm">
-              I look forward to the chance to collaborate on meaningful
-              projects. Together, we can create work that makes a real impact.
-            </p>
+            <br />I look forward to the chance to collaborate on meaningful
+            projects. Together, we can create work that makes a real impact.
           </p>
         </div>
 
@@ -62,6 +60,7 @@ function Footer() {
           <ul>
             <li>
               <a
+                target="_blank"
                 href="https://www.linkedin.com/in/koushik-sarkar-0a57501b3/"
                 className="hover:text-white transition-colors text-sm duration-300"
               >
@@ -82,6 +81,7 @@ function Footer() {
             </li>
             <li>
               <a
+                target="_blank"
                 href="https://github.com/KoushikSarkarGit"
                 className="hover:text-white text-sm transition-colors duration-300"
               >
