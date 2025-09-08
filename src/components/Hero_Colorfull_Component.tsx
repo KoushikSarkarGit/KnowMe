@@ -75,7 +75,7 @@ export function Hero_Colorfull_Component() {
           duration: 0.5,
           ease: [0.4, 0.0, 0.2, 1],
         }}
-        className="mt-25 text-2xl px-3 md:text-2xl lg:text-3xl font-bold text-neutral-700 dark:text-white max-w-7xl leading-relaxed lg:leading-snug text-center mx-auto "
+        className="mt-25 text-2xl md:px-5 px-10 md:text-2xl lg:text-3xl font-bold text-neutral-700 dark:text-white max-w-7xl leading-relaxed lg:leading-snug text-center mx-auto "
       >
         I specialize in{" "}
         <Highlight className="text-black dark:text-white">

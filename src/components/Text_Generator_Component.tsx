@@ -8,7 +8,7 @@ Let’s build something awesome.
 
 export function Text_Generator_Component() {
   return (
-    <div className="max-w-7xl whitespace-pre-line">
+    <div className="max-w-7xl md:px-5 px-10 whitespace-pre-line">
       <TextGenerateEffect words={words} />
     </div>
   );

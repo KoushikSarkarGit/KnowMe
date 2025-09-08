@@ -3,7 +3,6 @@ import React, { useState } from "react";
 import { motion } from "motion/react";
 import { cn } from "@/lib/utils";
 import toast, { Toaster } from "react-hot-toast";
-// import { useRouter } from "next/router";
 
 export const PinContainer = ({
   children,
@@ -23,7 +22,6 @@ export const PinContainer = ({
   const [transform, setTransform] = useState(
     "translate(-50%,-50%) rotateX(0deg)"
   );
-  // const router = useRouter();
 
   const onMouseEnter = () => {
     setTransform("translate(-50%,-50%) rotateX(40deg) scale(0.8)");
@@ -49,7 +47,7 @@ export const PinContainer = ({
 
       <div
         className={cn(
-          "relative group/pin z-50  cursor-pointer",
+          "relative group/pin z-40  cursor-pointer",
           containerClassName
         )}
         onMouseEnter={onMouseEnter}
