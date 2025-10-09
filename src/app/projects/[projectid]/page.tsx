@@ -42,14 +42,16 @@ export default async function ProjectViewPage({
               </div>
 
               <div className=" w-full px-5 flex flex-row justify-around">
-                <Link href={project.livelink || ""} target="_blank">
-                  <Button
-                    borderRadius="1.75rem"
-                    className="bg-white herobtn dark:bg-black text-black dark:text-white border-neutral-200 dark:border-slate-800"
-                  >
-                    Live Demo
-                  </Button>
-                </Link>
+                {project.isLive && (
+                  <Link href={project.livelink || ""} target="_blank">
+                    <Button
+                      borderRadius="1.75rem"
+                      className="bg-white herobtn dark:bg-black text-black dark:text-white border-neutral-200 dark:border-slate-800"
+                    >
+                      Live Demo
+                    </Button>
+                  </Link>
+                )}
 
                 <Link href={project.githubrepo} target="_blank">
                   <Button

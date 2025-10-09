@@ -47,11 +47,7 @@ function SecondarySection() {
                       <p className="mt-1 text-sm text-neutral-600 dark:text-neutral-400 flex-grow">
                         {item.description}
                       </p>
-                      <Link
-                        className="mt-3"
-                        target="_blank"
-                        href={`${item.livelink}`}
-                      >
+                      <Link className="mt-3" href={`/projects/${item.id}`}>
                         <Button
                           borderRadius="1.75rem"
                           className="bg-white herobtn dark:bg-black text-black dark:text-white border-neutral-200 dark:border-slate-800"

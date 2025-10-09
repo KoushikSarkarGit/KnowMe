@@ -30,16 +30,45 @@
       },
       {
         "id": 3,
-        "title": "RateMe",
-        "slug": "advanced-vocal-techniques",
-        "description": "Enhance your singing with advanced vocal techniques for intermediate to advanced learners.",
-        "fullDescription": "coming soon",
+        "title": "Simply Chat",
+        "slug": "simple-live-chatting",
+        "description": "Connect instantly through real-time chat with friends and communities.",
+        "fullDescription": "Chat instantly with anyone in real time — no sign-ups, no data tracking, and no history. Built with React, Node.js, Express, and Socket.IO, this platform ensures complete anonymity and privacy. Once you leave, all conversations disappear forever. Simple, fast, and truly ephemeral chatting.",
         "isLive": true,
         "owner": "Koushik Sarkar",
         "isFeatured": true,
-        "image": "/dummypic.png",
-        "githubrepo":"https://github.com/KoushikSarkarGit",
-        "skillsUsed": ["React Js", "Javascript", "Node Js", "Express Js", "MongoDB", "HTML", "CSS", "Mongoose", "Bootstrap", "Tailwind CSS" ]
+        "image": "/SimplyChat.png",
+        "livelink": "https://simple-chat-app-3o6b.onrender.com/",
+        "githubrepo":"https://github.com/KoushikSarkarGit/Simple-Chat-App",
+        "skillsUsed": ["React Js", "Typescript", "Node Js", "Express Js", "Socket IO", "HTML", "CSS" ]
+      },
+      {
+        "id": 4,
+        "title": "News Cafe",
+        "slug": "news-cafe",
+        "description": "Stay informed with the latest headlines and stories from around the world.",
+        "fullDescription": "News Café brings you fresh, real-time updates on the latest headlines and trending stories from trusted sources. Built with modern web technologies, it delivers a fast and clean reading experience. No accounts, no tracking — just straightforward news, curated for you. Stay informed, stay curious.",
+        "isLive": false,
+        "owner": "Koushik Sarkar",
+        "isFeatured": false,
+        "image": "/newscafe-min.png",
+        "livelink": "",
+        "githubrepo":"https://github.com/KoushikSarkarGit/Jeet-s-NewsCafe-mern-news-website",
+        "skillsUsed": ["React Js", "NewsAPI", "REST", "Javascript", "HTML", "CSS" ]
+      },
+      {
+        "id": 5,
+        "title": "Habit Tracker",
+        "slug": "habit-tracker",
+        "description": "A clean and minimal habit tracker built to showcase elegant, functional UI design.",
+        "fullDescription": "This habit tracker is a personal portfolio project built to demonstrate my ability to create smooth, functional web apps with strong state management. It features a clean and responsive UI, daily habit tracking, and streak visualization — all powered by Redux Toolkit for efficient and scalable state handling. No sign-ups or data storage, ensuring a lightweight and privacy-friendly experience that reflects my focus on modern, maintainable frontend architecture.",
+        "isLive": false,
+        "owner": "Koushik Sarkar",
+        "isFeatured": false,
+        "image": "/habittracker-min.png",
+        "livelink": "",
+        "githubrepo":"https://github.com/KoushikSarkarGit/Habit-Tracker",
+        "skillsUsed": ["React Js", "Redux Toolkit", "Typescript", "Javascript","Tailwind CSS", "HTML" ]
       }
       
     ]
