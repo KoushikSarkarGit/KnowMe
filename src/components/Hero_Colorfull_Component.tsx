@@ -16,7 +16,7 @@ export function Hero_Colorfull_Component() {
   });
 
   const LeetcodeData = {
-    id: 111,
+    id: "111",
     title: "Visit Leetcode Profile",
     slug: "leetcode",
     description: "leetcode description",
@@ -24,7 +24,7 @@ export function Hero_Colorfull_Component() {
     image: "/leetcodeSc.png",
   };
   const GithubData = {
-    id: 111,
+    id: "111",
     title: "Visit Github Profile",
     slug: "Github",
     description: "Github description",

@@ -4,11 +4,7 @@ import Link from "next/link";
 import AllProjects from "@/helper/AllProjects.json";
 import Project from "@/models/Project";
 
-export default async function ProjectViewPage({
-  params,
-}: {
-  params: { projectid: string };
-}) {
+export default async function ProjectViewPage({ params }: { params: any }) {
   const { projectid } = await params;
   const project = AllProjects.Projects.find(
     (item: Project) => item.id === projectid
