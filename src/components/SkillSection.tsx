@@ -1,11 +1,11 @@
 "use client";
 
 import { GlowingCards } from "./GlowingCards";
-import { skills as SkillList } from "@/helper/skills.json";
+import allskills from "@/helper/skills.json";
 import SkillPayload from "@/models/skillpayload";
 import { useState } from "react";
-// import { motion, AnimatePresence } from "framer-motion";
 
+const SkillList = allskills.skills;
 function SkillSection() {
   const [isall, setIsall] = useState(false);
   const tooggleSkills = () => {
@@ -23,24 +23,15 @@ function SkillSection() {
             item.isFeatured && <GlowingCards key={index * 111} payload={item} />
           );
         })}
-        {/* <AnimatePresence> */}
+
         {isall &&
           SkillList.map((item: SkillPayload, index) => {
             return (
               !item.isFeatured && (
-                // <motion.div
-                //   key={index}
-                //   initial={{ opacity: 0, y: -20 }}
-                //   animate={{ opacity: 1, y: 0 }}
-                //   exit={{ opacity: 0, y: -20 }}
-                //   transition={{ duration: 0.4 }}
-                // >
                 <GlowingCards key={index * 111} payload={item} />
-                // </motion.div>
               )
             );
           })}
-        {/* </AnimatePresence> */}
       </div>
 
       <div className=" mt-15 mb-15 w-full flex justify-center">
