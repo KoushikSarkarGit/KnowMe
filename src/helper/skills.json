@@ -1,7 +1,7 @@
 {
     "skills": [
         {
-            "id": 1,
+            "id": "1",
             "title": "React Js",
             "slug": "react-js",
             "description": "JavaScript library for building modern web and mobile UIs.",
@@ -9,7 +9,7 @@
             "image": "/Skill_Logo/react_logo.png"
         },
         {
-            "id": 2,
+            "id": "2",
             "title": "Next Js",
             "slug": "next-js",
             "description": "React framework for building fast, SEO-friendly fullstack web apps.",
@@ -17,7 +17,7 @@
             "image": "/Skill_Logo/nextjs-logo.png"
         },
         {
-            "id": 3,
+            "id": "3",
             "title": "Node Js",
             "slug": "node-js",
             "description": "Runtime for building fast, scalable server-side applications.",
@@ -25,7 +25,7 @@
             "image": "/Skill_Logo/Node_logo.png"
         },
         {
-            "id": 4,
+            "id": "4",
             "title": "Javascript",
             "slug": "javascript",
             "description": "Scripting language for dynamic web pages and applications.",
@@ -33,7 +33,7 @@
             "image": "/Skill_Logo/JavaScript-logo.png"
         },
         {
-            "id": 5,
+            "id": "5",
             "title": "TypeScript",
             "slug": "typeScript",
             "description": "Typed superset of JavaScript for safer, scalable coding.",
@@ -41,7 +41,7 @@
             "image": "/Skill_Logo/typescript_logo.png"
         },
         {
-            "id": 6,
+            "id": "6",
             "title": "MongoDB",
             "slug": "mongodb",
             "description": "NoSQL database for flexible, scalable, document storage.",
@@ -49,7 +49,7 @@
             "image": "/Skill_Logo/MongoDB_logo.png"
         },
         {
-            "id": 7,
+            "id": "7",
             "title": "Express Js",
             "slug": "express-js",
             "description": "Fast, minimal web framework for Node.js backend APIs.",
@@ -57,7 +57,7 @@
             "image": "/Skill_Logo/express-logo.png"
         },
          {
-            "id": 8,
+            "id": "8",
             "title": "Java",
             "slug": "Java",
             "description": "Versatile language for building cross-platform applications.",
@@ -65,7 +65,7 @@
             "image": "/Skill_Logo/java-logo.png"
         },
         {
-            "id": 9,
+            "id": "9",
             "title": "Docker",
             "slug": "docker",
             "description": "Platform for building, packaging, and containerizing applications.",
@@ -73,7 +73,7 @@
             "image": "/Skill_Logo/dockerimg.png"
         },
          {
-            "id": 10,
+            "id": "10",
             "title": "Kubernetes",
             "slug": "kubernetes",
             "description": "For deploying, scaling, and managing containerized applications.",
@@ -82,7 +82,7 @@
         },
        
         {
-            "id": 11,
+            "id": "11",
             "title": "HTML",
             "slug": "html",
             "description": "Standard markup language for structuring web pages.",
@@ -90,7 +90,7 @@
             "image": "/Skill_Logo/html-logo.png"
         },
         {
-            "id": 12,
+            "id": "12",
             "title": "CSS",
             "slug": "css",
             "description": "Style sheet language for designing beautiful web pages.",
@@ -98,7 +98,7 @@
             "image": "/Skill_Logo/css-logo.png"
         },
         {
-            "id": 13,
+            "id": "13",
             "title": "Mendix",
             "slug": "mendix",
             "description": "Low-code platform for building enterprise web and mobile apps.",
@@ -106,7 +106,7 @@
             "image": "/Skill_Logo/mendix-logo.png"
         },
         {
-            "id": 14,
+            "id": "14",
             "title": "TailWind CSS",
             "slug": "tailwind-css",
             "description": "Utility-first CSS framework for fast, responsive designs.",
@@ -114,7 +114,7 @@
             "image": "/Skill_Logo/tailwind-logo.png"
         },
         {
-            "id": 15,
+            "id": "15",
             "title": "Spring Boot",
             "slug": "spring-boot",
             "description": "Framework for building Java-based backend APIs and services.",
@@ -122,7 +122,7 @@
             "image": "/Skill_Logo/spring-boot-logo.png"
         },
         {
-            "id": 16,
+            "id": "16",
             "title": "MySQL",
             "slug": "mysql",
             "description": "Relational database system for structured data management.",
@@ -130,7 +130,7 @@
             "image": "/Skill_Logo/mysql-logo.png"
         },
         {
-            "id": 17,
+            "id": "17",
             "title": "GIT",
             "slug": "git",
             "description": "Version control system for tracking and managing code changes.",
@@ -138,7 +138,7 @@
             "image": "/Skill_Logo/git-logo.png"
         },
          {
-            "id": 18,
+            "id": "18",
             "title": "C++",
             "slug": "c++",
             "description": "Powerful language for system software, games, and applications.",
@@ -146,7 +146,7 @@
             "image": "/Skill_Logo/cpp-logo.png"
         },
         {
-            "id": 19,
+            "id": "19",
             "title": "Mongoose ODM",
             "slug": "mongoose-odm",
             "description": "ODM library for managing MongoDB data in Node.js apps.",
@@ -154,7 +154,7 @@
             "image": "/Skill_Logo/mongoose-logo.png"
         },
         {
-            "id": 20,
+            "id": "20",
             "title": "Data Structures and Algorithms",
             "slug": "data-structures-and-algorithms",
             "description": "Write efficient and optimized code.",

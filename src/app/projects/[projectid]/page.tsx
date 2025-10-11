@@ -7,11 +7,11 @@ import Project from "@/models/Project";
 export default async function ProjectViewPage({
   params,
 }: {
-  params: { projectid: number };
+  params: { projectid: string };
 }) {
   const { projectid } = await params;
   const project = AllProjects.Projects.find(
-    (item: Project) => item.id == projectid
+    (item: Project) => item.id === projectid
   );
 
   return (

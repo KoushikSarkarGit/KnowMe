@@ -1,7 +1,7 @@
 {
     "featuredprojects": [
       {
-        "id": 1,
+        "id": "1",
         "title": "Connectify",
         "slug": "social-media-site",
         "description": "Your personal space to share moments, chat in real-time, and build your own community — simple, secure, and clutter-free.",
@@ -15,7 +15,7 @@
         "skillsUsed": ["React Js", "Javascript", "Node Js", "Express Js", "MongoDB", "HTML", "CSS", "Mongoose", "Bootstrap", "Tailwind CSS" ]
       },
       {
-        "id": 2,
+        "id": "2",
         "title": "Jeet's Market",
         "slug": "a-complete-ecommerce-site",
         "description": "Discover quality products at great prices — fast shipping, secure checkout, and a seamless shopping experience. ",
@@ -29,7 +29,7 @@
         "skillsUsed": ["React Js", "Javascript", "Node Js", "Express Js", "MongoDB", "HTML", "CSS", "Mongoose", "Bootstrap", "Tailwind CSS" ] 
       },
       {
-        "id": 3,
+        "id": "3",
         "title": "Simply Chat",
         "slug": "simple-live-chatting",
         "description": "Connect instantly through real-time chat with friends and communities.",
