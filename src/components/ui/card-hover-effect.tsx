@@ -3,7 +3,7 @@ import { cn } from "@/lib/utils";
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import Project from "@/models/Project";
-
+import Image from "next/image";
 import { useState } from "react";
 
 export const HoverEffect = ({
@@ -83,7 +83,7 @@ export const CardImage = ({ imgsrc }: { imgsrc?: string }) => {
   return (
     imgsrc && (
       <div className="phover flex justify-center items-center ">
-        <img
+        <Image
           className=" rounded-[18px]"
           src={imgsrc}
           width={400}

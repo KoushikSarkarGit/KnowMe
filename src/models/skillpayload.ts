@@ -1,9 +1,9 @@
 interface SkillPayload {
-            "id": Number,
+            "id": number,
             "title": string,
             "slug": string,
             "description": string,
-            "isFeatured": Boolean,
+            "isFeatured": boolean,
             "image": string
 }
 

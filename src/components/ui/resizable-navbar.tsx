@@ -1,7 +1,7 @@
 "use client";
 import { cn } from "@/lib/utils";
 import { IconMenu2, IconX } from "@tabler/icons-react";
-import logo from "./portfoliologov3.jpg";
+
 import {
   motion,
   AnimatePresence,
@@ -12,6 +12,7 @@ import {
 import React, { useRef, useState } from "react";
 import BlueLine from "../BlueLine";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 interface NavbarProps {
   children: React.ReactNode;
@@ -243,8 +244,8 @@ export const NavbarLogo = () => {
       href="#"
       className="relative z-20 mr-4 flex items-center space-x-2 px-2 py-1 text-sm font-normal text-black"
     >
-      <img
-        src={logo.src}
+      <Image
+        src={"/portfoliologov3.jpg"}
         alt="logo"
         className="rounded"
         width={30}

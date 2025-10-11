@@ -4,6 +4,7 @@ import courseData from "../helper/FeaturedProjects.json";
 import { BackgroundGradient } from "./ui/background-gradient";
 import { Button } from "./ui/moving-border";
 import Project from "@/models/Project";
+import Image from "next/image";
 
 function SecondarySection() {
   const featuredProjects = courseData.featuredprojects.filter(
@@ -31,7 +32,7 @@ function SecondarySection() {
                   <BackgroundGradient className="flex flex-col rounded-[22px] bg-white dark:bg-zinc-900 overflow-hidden h-full max-w-sm">
                     {item.image && (
                       <div className="phover flex justify-center items-center p-4">
-                        <img
+                        <Image
                           className=" rounded-[18px]"
                           src={item.image}
                           width={400}

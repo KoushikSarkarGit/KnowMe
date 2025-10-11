@@ -3,7 +3,7 @@ import { motion } from "motion/react";
 import { HeroHighlight, Highlight } from "./ui/hero-highlight";
 import { Animated_Tooltip_Component } from "./Animated_Tooltip_Component";
 import { Text_Generator_Component } from "./Text_Generator_Component";
-import React, { lazy, Suspense } from "react";
+import React, { Suspense } from "react";
 import { useInView } from "react-intersection-observer";
 
 import { AboutMeGlowingCards } from "./AboutMeGlowingCards";

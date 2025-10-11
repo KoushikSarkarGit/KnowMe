@@ -2,6 +2,7 @@
 
 import { GlowingEffect } from "@/components/ui/glowing-effect";
 import SkillPayload from "@/models/skillpayload";
+import Image from "next/image";
 
 interface GlowingCardsProps {
   payload: SkillPayload; // Define the type of the payload
@@ -21,10 +22,11 @@ export function GlowingCards({ payload }: GlowingCardsProps) {
       />
       <div className="border-0.75 relative flex h-full  flex-col justify-center   overflow-hidden rounded-xl px-4   dark:shadow-[0px_0px_15px_0px_#2D2D2D]">
         <div className="relative flex flex-1 justify-between items-center gap-1">
-          <div className="w-17 h-17 bg-white flex flex-row items-center rounded-lg  ">
-            <img
+          <div className="w-17 h-17  bg-white relative rounded-lg  ">
+            <Image
+              fill
               src={payload.image}
-              className="object-cover rounded"
+              className="object-contain rounded"
               alt="logo"
             />
           </div>

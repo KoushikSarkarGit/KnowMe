@@ -1,8 +1,7 @@
 "use client";
 import React from "react";
 import { StickyScroll } from "./ui/sticky-scroll-reveal";
-
-
+import Image from "next/image";
 
 const content = [
   {
@@ -21,8 +20,8 @@ const content = [
       "See changes as they happen. With our platform, you can track every modification in real time. No more confusion about the latest version of your project. Say goodbye to the chaos of version control and embrace the simplicity of real-time updates.",
     content: (
       <div className="flex h-full w-full items-center justify-center text-white">
-        <img
-          src= "https://cdn.pixabay.com/photo/2022/12/03/13/01/butterfly-7632646_1280.jpg"
+        <Image
+          src="https://cdn.pixabay.com/photo/2022/12/03/13/01/butterfly-7632646_1280.jpg"
           width={300}
           height={300}
           className="h-full w-full object-cover"

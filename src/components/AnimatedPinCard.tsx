@@ -1,6 +1,8 @@
 "use client";
 import React from "react";
 import { PinContainer } from "./ui/3d-pin";
+import Image from "next/image";
+Image;
 type AnimatedPinCardProps = {
   title: string;
   href: string;
@@ -23,10 +25,11 @@ export function AnimatedPinCard({
         >
           <div className="border-0.75 relative flex h-full  flex-col justify-center   overflow-hidden rounded-xl px-4   dark:shadow-[0px_0px_15px_0px_#2D2D2D]">
             <div className="relative flex flex-1 justify-between items-center gap-1">
-              <div className="w-17 h-17 dark:bg-black bg-white flex flex-row items-center rounded-lg  ">
-                <img
+              <div className="w-17 h-17 dark:bg-black bg-white relative rounded-lg  ">
+                <Image
+                  fill
                   src={image}
-                  className="object-cover rounded-xl"
+                  className="object-contain rounded-xl"
                   alt="logo"
                 />
               </div>

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import toast, { Toaster } from "react-hot-toast";
+import toast from "react-hot-toast";
 
 function Footer() {
   return (
