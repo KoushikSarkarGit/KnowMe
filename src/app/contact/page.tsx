@@ -54,14 +54,14 @@ export default function ContactMe() {
                 platform={"Linkedin"}
                 title={"linkedin.com/in/koushik-sarkar-0a57501b3"}
                 href={"https://www.linkedin.com/in/koushik-sarkar-0a57501b3/"}
-                image={"/Linkedin_logo.png"}
+                image={"/LinkedIn_logo.png"}
                 iscopy={false}
               />
               <AnimatedPinCard
                 platform={"Whatsapp"}
                 title={"9051276204"}
                 href={"https://www.linkedin.com/in/koushik-sarkar-0a57501b3/"}
-                image={"/Whatsapp_logo.png"}
+                image={"/whatsapp_logo.png"}
                 iscopy={true}
               />
             </div>
