@@ -56,8 +56,16 @@
             "isFeatured": true,
             "image": "/Skill_Logo/express-logo.png"
         },
-         {
+        {
             "id": "8",
+            "title": "Google Cloud Platform",
+            "slug": "google-cloud",
+            "description": "Cloud platform for scalable apps and services.",
+            "isFeatured": true,
+            "image": "/Skill_Logo/google-cloud-platform.png"
+        },
+        {
+            "id": "118",
             "title": "Java",
             "slug": "Java",
             "description": "Versatile language for building cross-platform applications.",
@@ -72,7 +80,7 @@
             "isFeatured": false,
             "image": "/Skill_Logo/dockerimg.png"
         },
-         {
+        {
             "id": "10",
             "title": "Kubernetes",
             "slug": "kubernetes",
@@ -80,7 +88,6 @@
             "isFeatured": false,
             "image": "/Skill_Logo/kubernetesimg.png"
         },
-       
         {
             "id": "11",
             "title": "HTML",
@@ -137,7 +144,7 @@
             "isFeatured": false,
             "image": "/Skill_Logo/git-logo.png"
         },
-         {
+        {
             "id": "18",
             "title": "C++",
             "slug": "c++",
@@ -161,6 +168,5 @@
             "isFeatured": false,
             "image": "/Skill_Logo/dsa-logo.png"
         }
-
     ]
 }

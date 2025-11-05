@@ -24,7 +24,7 @@
         "owner": "Koushik Sarkar",
         "isFeatured": true,
         "image": "/jeetsmarketpic.png",
-        "livelink": "https://jeets-market.onrender.com/",
+        "livelink": "https://jeets-market-backup.onrender.com/",
         "githubrepo":"https://github.com/KoushikSarkarGit/seperate-frontend-mern",
         "skillsUsed": ["React Js", "Javascript", "Node Js", "Express Js", "MongoDB", "HTML", "CSS", "Mongoose", "Bootstrap", "Tailwind CSS" ] 
       },
