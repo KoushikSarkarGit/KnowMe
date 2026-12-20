@@ -1,172 +1,172 @@
 {
-    "skills": [
-        {
-            "id": "1",
-            "title": "React Js",
-            "slug": "react-js",
-            "description": "JavaScript library for building modern web and mobile UIs.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/react_logo.png"
-        },
-        {
-            "id": "2",
-            "title": "Next Js",
-            "slug": "next-js",
-            "description": "React framework for building fast, SEO-friendly fullstack web apps.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/nextjs-logo.png"
-        },
-        {
-            "id": "3",
-            "title": "Node Js",
-            "slug": "node-js",
-            "description": "Runtime for building fast, scalable server-side applications.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/Node_logo.png"
-        },
-        {
-            "id": "4",
-            "title": "Javascript",
-            "slug": "javascript",
-            "description": "Scripting language for dynamic web pages and applications.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/JavaScript-logo.png"
-        },
-        {
-            "id": "5",
-            "title": "TypeScript",
-            "slug": "typeScript",
-            "description": "Typed superset of JavaScript for safer, scalable coding.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/typescript_logo.png"
-        },
-        {
-            "id": "6",
-            "title": "MongoDB",
-            "slug": "mongodb",
-            "description": "NoSQL database for flexible, scalable, document storage.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/MongoDB_logo.png"
-        },
-        {
-            "id": "7",
-            "title": "Express Js",
-            "slug": "express-js",
-            "description": "Fast, minimal web framework for Node.js backend APIs.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/express-logo.png"
-        },
-        {
-            "id": "8",
-            "title": "Google Cloud Platform",
-            "slug": "google-cloud",
-            "description": "Cloud platform for scalable apps and services.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/google-cloud-platform.png"
-        },
-        {
-            "id": "118",
-            "title": "Java",
-            "slug": "Java",
-            "description": "Versatile language for building cross-platform applications.",
-            "isFeatured": true,
-            "image": "/Skill_Logo/java-logo.png"
-        },
-        {
-            "id": "9",
-            "title": "Docker",
-            "slug": "docker",
-            "description": "Platform for building, packaging, and containerizing applications.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/dockerimg.png"
-        },
-        {
-            "id": "10",
-            "title": "Kubernetes",
-            "slug": "kubernetes",
-            "description": "For deploying, scaling, and managing containerized applications.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/kubernetesimg.png"
-        },
-        {
-            "id": "11",
-            "title": "HTML",
-            "slug": "html",
-            "description": "Standard markup language for structuring web pages.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/html-logo.png"
-        },
-        {
-            "id": "12",
-            "title": "CSS",
-            "slug": "css",
-            "description": "Style sheet language for designing beautiful web pages.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/css-logo.png"
-        },
-        {
-            "id": "13",
-            "title": "Mendix",
-            "slug": "mendix",
-            "description": "Low-code platform for building enterprise web and mobile apps.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/mendix-logo.png"
-        },
-        {
-            "id": "14",
-            "title": "TailWind CSS",
-            "slug": "tailwind-css",
-            "description": "Utility-first CSS framework for fast, responsive designs.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/tailwind-logo.png"
-        },
-        {
-            "id": "15",
-            "title": "Spring Boot",
-            "slug": "spring-boot",
-            "description": "Framework for building Java-based backend APIs and services.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/spring-boot-logo.png"
-        },
-        {
-            "id": "16",
-            "title": "MySQL",
-            "slug": "mysql",
-            "description": "Relational database system for structured data management.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/mysql-logo.png"
-        },
-        {
-            "id": "17",
-            "title": "GIT",
-            "slug": "git",
-            "description": "Version control system for tracking and managing code changes.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/git-logo.png"
-        },
-        {
-            "id": "18",
-            "title": "C++",
-            "slug": "c++",
-            "description": "Powerful language for system software, games, and applications.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/cpp-logo.png"
-        },
-        {
-            "id": "19",
-            "title": "Mongoose ODM",
-            "slug": "mongoose-odm",
-            "description": "ODM library for managing MongoDB data in Node.js apps.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/mongoose-logo.png"
-        },
-        {
-            "id": "20",
-            "title": "Data Structures and Algorithms",
-            "slug": "data-structures-and-algorithms",
-            "description": "Write efficient and optimized code.",
-            "isFeatured": false,
-            "image": "/Skill_Logo/dsa-logo.png"
-        }
-    ]
+  "skills": [
+    {
+      "id": "1",
+      "title": "React.js",
+      "slug": "react-js",
+      "description": "JavaScript library for building modern web and mobile UIs.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/react_logo.png"
+    },
+    {
+      "id": "21",
+      "title": "Python",
+      "slug": "python",
+      "description": "Language for AI applications, backend services, automation, and data workflows.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/python_logo.png"
+    },
+    {
+      "id": "22",
+      "title": "FastAPI",
+      "slug": "fastapi",
+      "description": "Python framework for building high-performance REST APIs and AI services.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/fastapi_logo.png"
+    },
+    {
+      "id": "23",
+      "title": "LangChain",
+      "slug": "langchain",
+      "description": "Framework for building LLM applications with tools and retrieval workflows.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/langchainlogo.png"
+    },
+    {
+      "id": "24",
+      "title": "LangGraph",
+      "slug": "langgraph",
+      "description": "Framework for building stateful, controllable agent and LLM workflows.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/langgraph.png"
+    },
+    {
+      "id": "4",
+      "title": "JavaScript",
+      "slug": "javascript",
+      "description": "Scripting language for dynamic web pages and applications.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/JavaScript-logo.png"
+    },
+    {
+      "id": "25",
+      "title": "Agentic AI & RAG",
+      "slug": "agentic-ai-rag",
+      "description": "Agent workflows and retrieval systems with tool calling and human validation.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/langgraph.png"
+    },
+    {
+      "id": "26",
+      "title": "PostgreSQL",
+      "slug": "postgresql",
+      "description": "Relational database used with pgvector for retrieval-enabled applications.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/postgres_logo.png"
+    },
+    {
+      "id": "3",
+      "title": "Node.js",
+      "slug": "node-js",
+      "description": "Runtime for building fast, scalable server-side applications.",
+      "isFeatured": true,
+      "image": "/Skill_Logo/Node_logo.png"
+    },
+    {
+      "id": "2",
+      "title": "Next.js",
+      "slug": "next-js",
+      "description": "React framework for building fast, SEO-friendly fullstack web apps.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/nextjs-logo.png"
+    },
+    {
+      "id": "5",
+      "title": "TypeScript",
+      "slug": "typeScript",
+      "description": "Typed superset of JavaScript for safer, scalable coding.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/typescript_logo.png"
+    },
+    {
+      "id": "6",
+      "title": "MongoDB",
+      "slug": "mongodb",
+      "description": "NoSQL database for document storage; basic experience.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/MongoDB_logo.png"
+    },
+    {
+      "id": "7",
+      "title": "Express.js",
+      "slug": "express-js",
+      "description": "Fast, minimal web framework for Node.js backend APIs.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/express-logo.png"
+    },
+    {
+      "id": "9",
+      "title": "Docker",
+      "slug": "docker",
+      "description": "Platform for building, packaging, and containerizing applications.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/dockerimg.png"
+    },
+    {
+      "id": "10",
+      "title": "Kubernetes",
+      "slug": "kubernetes",
+      "description": "For deploying, scaling, and managing containerized applications.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/kubernetesimg.png"
+    },
+    {
+      "id": "11",
+      "title": "HTML",
+      "slug": "html",
+      "description": "Standard markup language for structuring web pages.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/html-logo.png"
+    },
+    {
+      "id": "12",
+      "title": "CSS",
+      "slug": "css",
+      "description": "Style sheet language for designing beautiful web pages.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/css-logo.png"
+    },
+    {
+      "id": "13",
+      "title": "Mendix",
+      "slug": "mendix",
+      "description": "Low-code platform for building enterprise web and mobile apps.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/mendix-logo.png"
+    },
+    {
+      "id": "17",
+      "title": "GIT",
+      "slug": "git",
+      "description": "Version control system for tracking and managing code changes.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/git-logo.png"
+    },
+    {
+      "id": "18",
+      "title": "C++",
+      "slug": "c++",
+      "description": "Powerful language for system software, games, and applications.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/cpp-logo.png"
+    },
+    {
+      "id": "27",
+      "title": "Microsoft Azure",
+      "slug": "microsoft-azure",
+      "description": "Microsoft cloud platform; limited exposure.",
+      "isFeatured": false,
+      "image": "/Skill_Logo/azure_logo.jpg"
+    }
+  ]
 }

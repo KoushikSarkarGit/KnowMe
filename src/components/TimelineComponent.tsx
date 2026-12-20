@@ -4,14 +4,22 @@ import { Timeline } from "@/components/ui/timeline";
 export function TimelineComponent() {
   const data = [
     {
-      title: "2023",
+      title: "2023–Early 2024",
       subPoint: false,
-      company: "PWC India",
+      company: "PwC India",
       post: "Specialist 3",
-      jobrole: "Full stack developer",
+      jobrole: "React Developer",
+      content: <div>Joined PwC India after completing my B.Tech.</div>,
+    },
+    {
+      title: "",
+      subPoint: true,
       content: (
         <div>
-          Completed My B.tech and joined PWC India as an Specialist 3! 🥳
+          <strong>Frontend performance:</strong> Built responsive React
+          applications with reusable components and state management. Applied
+          memoization, caching, lazy loading, code splitting, and Next.js SSR,
+          reducing load times by up to 70% and initial load time by 40%.
         </div>
       ),
     },
@@ -20,9 +28,10 @@ export function TimelineComponent() {
       subPoint: true,
       content: (
         <div>
-          Developed backend APIs using Node.js and MongoDB, supporting multiple
-          front-end applications, ensuring seamless data flow and performance
-          optimization.
+          <strong>Backend APIs and scale:</strong> Developed Node.js and
+          Express.js APIs with MongoDB for multiple front-end applications, and
+          scalable microservices handling 10K+ concurrent requests. Secured
+          REST APIs with JWT authentication.
         </div>
       ),
     },
@@ -31,38 +40,23 @@ export function TimelineComponent() {
       subPoint: true,
       content: (
         <div>
-          Integrated third-party libraries like Chart.js, Recharts, and D3.js
-          for dynamic data visualization, along with payment services like
-          Braintree to enable secure transactions and streamline checkout
-          experiences.
-        </div>
-      ),
-    },
-    {
-      title: "",
-      subPoint: true,
-      content: (
-        <div>
-          Integrated third-party services (e.g., Braintree , Cloudinary),
-          enabling seamless payment processing, file storage etc.
+          <strong>Integrations and delivery:</strong> Built real-time chat with
+          WebSockets and integrated Chart.js, Recharts, D3.js, Braintree, and
+          Cloudinary. Worked with DevOps teams to containerize services with
+          Docker and deploy to AWS through GitHub Actions CI/CD.
         </div>
       ),
     },
     {
       title: "2024",
       subPoint: false,
-      company: "PWC India",
+      company: "PwC India",
       post: "Associate",
-      jobrole: "Full stack developer",
-      content: <div>Got promoted to Associate at PWC India! 🥳🥳</div>,
-    },
-    {
-      title: "",
-      subPoint: true,
+      jobrole: "Software Developer",
       content: (
         <div>
-          Designed and developed scalable microservices using Node.js &
-          Express.js, handling 10K+ concurrent requests efficiently.
+          Started building Python backend services with FastAPI and exploring
+          advanced RAG and agentic retrieval systems.
         </div>
       ),
     },
@@ -71,11 +65,9 @@ export function TimelineComponent() {
       subPoint: true,
       content: (
         <div>
-          Optimized UI using state management strategies with Redux and Context
-          API, leveraging advanced memoization techniques (React.memo, useMemo),
-          service workers for intelligent caching, and performance enhancements
-          like lazy loading and code splitting to minimize redundant network
-          requests and accelerate load times by 70%.
+          <strong>Python and FastAPI:</strong> Learned to build Python servers
+          with FastAPI and applied them to backend APIs and AI workflow
+          services.
         </div>
       ),
     },
@@ -84,8 +76,9 @@ export function TimelineComponent() {
       subPoint: true,
       content: (
         <div>
-          Secured REST APIs using JWT-based authentication for enhanced
-          security.
+          <strong>Advanced RAG:</strong> Built modular retrieval workflows
+          exploring vector search, semantic and late chunking, parent-child
+          retrieval, reranking, Agentic RAG, Graph RAG, and self-improving RAG.
         </div>
       ),
     },
@@ -94,40 +87,93 @@ export function TimelineComponent() {
       subPoint: true,
       content: (
         <div>
-          Designed and implemented a real-time chat system using WebSockets on
-          both backend (Node.js & Express.js) and frontend (React.js), enabling
-          seamless bi-directional communication.
-        </div>
-      ),
-    },
-    {
-      title: "",
-      subPoint: true,
-      content: (
-        <div>
-          Developed backend APIs using Node.js and MongoDB, supporting multiple
-          front-end applications, collaborated with DevOps and cross-functional
-          teams to containerize applications (Docker) and deploy services on AWS
-          (EC2, S3) via CI/CD pipelines (GitHub Actions), ensuring scalable and
-          reliable releases.
+          Integrated models through OpenRouter and added PII masking plus
+          LangSmith logging and tracing to the retrieval workflows.
         </div>
       ),
     },
     {
       title: "2025",
       subPoint: false,
-      company: "PWC India",
+      company: "PwC India",
       post: "Associate",
-      jobrole: "Full stack developer",
-      content: <div>Continued my journey with PWC.</div>,
+      jobrole: "Software Developer",
+      content: <div>Applied AI and automation to SAP workflows.</div>,
     },
     {
       title: "",
       subPoint: true,
       content: (
         <div>
-          Implemented server-side rendering (SSR) with Next.js, reducing initial
-          load time by 40%
+          <strong>SAP Configuration Migration Portal:</strong> Developed a
+          reusable React microfrontend chatbot with LangChain and LangGraph.
+          Structured tools ran Read, Transform, and Write APIs over Excel-based
+          configuration data, with human validation checkpoints. Reduced
+          migration completion time by 70–80%.
+        </div>
+      ),
+    },
+    {
+      title: "",
+      subPoint: true,
+      content: (
+        <div>
+          <strong>AI Automation Studio:</strong> Built an Electron, React, and
+          Python recorder for browser, Windows, and SAP GUI workflows using
+          Chrome DevTools Protocol and Windows UI Automation, reducing
+          test-script generation effort by about 80%.
+        </div>
+      ),
+    },
+    {
+      title: "",
+      subPoint: true,
+      content: (
+        <div>
+          <strong>Remote execution platform:</strong> Connected a React
+          frontend, FastAPI orchestrator, Python live agent, and execution
+          engine with REST APIs and secure WebSockets. Verified scripts with
+          SHA-256, ran child processes asynchronously, and streamed step-level
+          results. The Selenium WebDriver and VBScript-based SAP GUI execution
+          flow reduced test-execution effort by about 95%.
+        </div>
+      ),
+    },
+    {
+      title: "2026",
+      subPoint: false,
+      company: "PwC India",
+      post: "Associate",
+      jobrole: "Software Developer",
+      content: (
+        <div>
+          Continued developing AI-powered data and learning products.
+        </div>
+      ),
+    },
+    {
+      title: "",
+      subPoint: true,
+      content: (
+        <div>
+          <strong>Dynamic CART:</strong> Built a JSON-driven React dashboard
+          renderer and an AI data pipeline using Python, FastAPI, LangChain, and
+          LangGraph. Added validated KPI extraction and dashboard generation,
+          reducing manual preparation effort by 70–80%.
+        </div>
+      ),
+    },
+    {
+      title: "",
+      subPoint: true,
+      content: (
+        <div>
+          <strong>AI Engineering Learning and Interview Platform:</strong>
+          Designed a supervisor-led multi-agent system for parallel company,
+          job, and resume research, plus a stateful interview workflow with
+          adaptive follow-ups and explainable evaluation. Defined evaluation
+          and LLMOps plans for agent quality, observability, costs, and security
+          guardrails.
         </div>
       ),
     },
